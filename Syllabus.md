@@ -1,3 +1,5 @@
+![NYU SoE Logo](http://engineering.nyu.edu/files/engineering_long_black.jpg)
+
 **Creative Coding**
 
 **NYU Polytechnic School of Engineering: Integrated Digital Media**

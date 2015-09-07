@@ -14,11 +14,11 @@ hey all. so here's what i'd love everyone to try by wednesday:
 
 7 - on the lower right, click the **Clone in Desktop** button.
 
-8 - **GitHub** (the application) will pop up and ask you where to save the data. you should then be able to see the files locally.  You can open them in the p5.js Editor through the **Open** command under the **File** menu. Navigate to the folder for each project and open the file *sketch.js*.  You chould then be able to hit the *play* button and run the sketch.
+8 - **GitHub** (the application) will pop up and ask you where to save the data. you should then be able to see the files locally.  You can open them in the p5.js Editor through the **Open** command under the **File** menu. Navigate to the folder for each project and open the file *sketch.js*.  You chould then be able to hit the **Play** button (the triangle in the upper-left) and run the sketch.
 
-9 - whenever you need to download new stuff (e.g. after each class), open up GitHub again, highlight the repository, and select Pull from the Repository menu.
+9 - whenever you need to download new stuff (e.g. after each class), open up GitHub again, highlight the repository, and select **Pull** from the **Repository** menu.
 
-while you're figuring this out, watch some stuff for inspiration:
+While you're figuring this out, watch some stuff for inspiration:
 
 Casey Reas at Eyeo 2012: https://vimeo.com/45851523
 

@@ -18,7 +18,7 @@ hey all. so here's what i'd love everyone to try by wednesday:
 
 9 - whenever you need to download new stuff (e.g. after each class), open up GitHub again, highlight the repository, and select **Pull** from the **Repository** menu.
 
-While you're figuring this out, watch some stuff for inspiration:
+while you're figuring this out, watch some stuff for inspiration:
 
 Casey Reas at Eyeo 2012: https://vimeo.com/45851523
 

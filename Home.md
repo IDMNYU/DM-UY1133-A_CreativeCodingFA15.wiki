@@ -2,7 +2,7 @@ Welcome to the wiki for Creative Coding!
 
 Take a look at the [[Syllabus]].
 
-Getting Started: notes from [[Class 1]].
+**Getting Started**: notes from [[Class 1]].
 
 Software resources:
 

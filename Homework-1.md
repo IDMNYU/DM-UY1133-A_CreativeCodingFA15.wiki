@@ -6,6 +6,12 @@ The mission:
 
 Make a **drawing machine** using p5.js that generates something cool.  This is a pretty open-ended assignment, but try to make it make it feel like something more that's in a happy place between totally random and totally predetermined.  You can use the stuff we've made so far in class as templates.
 
+Your machine should, at minimum:
+
+* react in some way to the mouse.
+* be able to be cleared (completely erased) to start over.
+* use randomness in some cool way.
+
 Here are some links for inspiration:
 
 Pablo Garcia's [history of drawing machines](http://video.mit.edu/watch/pablo-garcia-a-brief-history-of-drawing-machines-since-1425-26876/) lecture at MIT.
@@ -31,4 +37,3 @@ Modern artists who make work that could be procedurally imitated:
 [Mark Rothko](https://en.wikipedia.org/wiki/Mark_Rothko)
 
 [Joan Mitchell](https://en.wikipedia.org/wiki/Joan_Mitchell)
-

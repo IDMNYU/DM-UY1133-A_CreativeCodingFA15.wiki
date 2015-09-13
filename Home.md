@@ -4,6 +4,8 @@ Take a look at the [[Syllabus]].
 
 **Getting Started**: notes from [[Class 1]].
 
+[[Homework 1]]: Drawing Machine.  Due 9/21.
+
 Software resources:
 
 [P5.js](http://p5js.org)

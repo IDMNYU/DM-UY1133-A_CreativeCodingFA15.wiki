@@ -8,7 +8,13 @@ Make a **drawing machine** using p5.js that generates something cool.  This is a
 
 Here are some links for inspiration:
 
-Tristan Perich's [drawing machines](http://www.tristanperich.com/#Artwork/Machine_Drawings).  Also on [vimeo](https://vimeo.com/84979899).
+Pablo Garcia's [history of drawing machines](http://video.mit.edu/watch/pablo-garcia-a-brief-history-of-drawing-machines-since-1425-26876/) lecture at MIT.
 
+Tristan Perich's [machine drawings](http://www.tristanperich.com/#Artwork/Machine_Drawings).  Also on [vimeo](https://vimeo.com/84979899).
 
+Sam Van Doorn's [STYN](http://www.samvandoorn.net/?/web/project-1/) project.
+
+Tim Knowles' [work](http://www.timknowles.co.uk/Work/tabid/264/Default.aspx) (in particular, check out the Vehicle Motion Drawings and the Postal Works).
+
+Eske Rex's [Drawing Machines](http://www.thisiscolossal.com/2011/04/drawingmachine-by-eske-rex/).
 

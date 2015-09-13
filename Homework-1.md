@@ -10,6 +10,8 @@ Here are some links for inspiration:
 
 Pablo Garcia's [history of drawing machines](http://video.mit.edu/watch/pablo-garcia-a-brief-history-of-drawing-machines-since-1425-26876/) lecture at MIT.
 
+Addie Wagenknecht's [Black Hawk Paint](http://placesiveneverbeen.com/index.php/black-hawk-paint/).
+
 Tristan Perich's [machine drawings](http://www.tristanperich.com/#Artwork/Machine_Drawings).  Also on [vimeo](https://vimeo.com/84979899).
 
 Sam Van Doorn's [STYN](http://www.samvandoorn.net/?/web/project-1/) project.

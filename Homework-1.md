@@ -18,3 +18,15 @@ Tim Knowles' [work](http://www.timknowles.co.uk/Work/tabid/264/Default.aspx) (in
 
 Eske Rex's [Drawing Machines](http://www.thisiscolossal.com/2011/04/drawingmachine-by-eske-rex/).
 
+Modern artists who make work that could be procedurally imitated:
+
+[Piet Mondrian](https://en.wikipedia.org/wiki/Piet_Mondrian)
+
+[Lee Krasner](https://en.wikipedia.org/wiki/Lee_Krasner)
+
+[Jackson Pollock](https://en.wikipedia.org/wiki/Jackson_Pollock)
+
+[Mark Rothko](https://en.wikipedia.org/wiki/Mark_Rothko)
+
+[Joan Mitchell](https://en.wikipedia.org/wiki/Joan_Mitchell)
+

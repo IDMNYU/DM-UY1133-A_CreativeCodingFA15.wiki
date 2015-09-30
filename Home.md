@@ -6,6 +6,8 @@ Take a look at the [[Syllabus]].
 
 [[Homework 1]]: Drawing Machine.  Due 9/21.
 
+[[Homework 2]]: Word Machine.  Due 10/5.
+
 Software resources:
 
 [P5.js](http://p5js.org)

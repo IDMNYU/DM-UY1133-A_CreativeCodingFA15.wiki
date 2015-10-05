@@ -9,7 +9,7 @@ Take a look at the [[Syllabus]].
 [[Homework 2]]: Word Machine.  Due 10/5.
 
 Human resources:
-Helen Carey GA for CC : helencarey@nyu.edu
+Helen Carey GA for CC : Fridays, 1-3pm, MAGNET 824; helencarey@nyu.edu
 
 Software resources:
 

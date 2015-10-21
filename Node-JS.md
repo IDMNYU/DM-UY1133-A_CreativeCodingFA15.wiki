@@ -40,24 +40,33 @@ You don't run it directly.  Instead, you link it into a NodeJS server file that 
     foo.startServer(8080);
     foo.debugServer(true);
 
+If you save that file as, e.g. 'testing.js', you would then open up a Terminal (Mac) or node.js command prompt (Windows), 'cd' into that folder, and type:
 
+    node testing.js
+
+You will see a friendly hello message:
+
+    lukeserver v.0.1!!!!
+    it slices. it dices.
+
+If you then open up Chrome, and point it to [http://localhost:8080](http://localhost:8080), you will be able to serve up web pages from that folder and subfolders within.
+
+If you want to work with serial data (from an Arduino), you would change your NodeJS server to start a serial port.  The name of the serial port is what you find under the Tools menu in the Arduino software.  On a Mac, it's typically something like '/dev/cu.usbmodem1411'.  On Windows, it's typically 'COM3' or 'COM4'.  So to run a server that also serves up Arduino data, you'd modify your Javascript to say:
 
 ON MAC:
 
-var foo = require('./lukeserver.js');
-foo.startServer(8080);
-foo.startSerial('/dev/cu.usbmodem1411');
-foo.debugServer(true);
-foo.debugSerial(true);
+    var foo = require('./lukeserver.js');
+    foo.startServer(8080);
+    foo.startSerial('/dev/cu.usbmodem1411');
+    foo.debugServer(true);
+    foo.debugSerial(true);
 
 on PC:
 
-ON MAC:
+    var foo = require('./lukeserver.js');
+    foo.startServer(8080);
+    foo.startSerial('COM3');
+    foo.debugServer(true);
+    foo.debugSerial(true);
 
-var foo = require('./lukeserver.js');
-foo.startServer(8080);
-foo.startSerial('COM3');
-foo.debugServer(true);
-foo.debugSerial(true);
-
-this will connect to an Arduino and start streaming data on port 8080.
+This will connect to an Arduino and start streaming data via web socket to any browsers connected on port 8080.  If you look at the Class12 examples, you'll see how this can work.

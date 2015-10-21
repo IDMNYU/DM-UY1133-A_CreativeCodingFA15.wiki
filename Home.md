@@ -11,6 +11,8 @@ Take a look at the [[Syllabus]].
 Human resources:
 Helen Carey GA for CC : Fridays, 1-3pm, MAGNET 824; helencarey@nyu.edu
 
+[[Node JS]] setup instructions for running your own server.
+
 Software resources:
 
 [P5.js](http://p5js.org)

@@ -1,0 +1,51 @@
+Hey gang.  Here's how to get setup with Node JS so that it will (a) serve webpages and (b) connect to a serial port for Arduino.
+
+The stuff you need is in the Class 12 repository.  The main file you're gonna work with is called 'lukeserver.js'.  You link it into a Node js file that you write by using 'require' and binding it to a variable.  For example:
+
+ON MAC:
+
+var foo = require('./lukeserver.js');
+foo.startServer(8080);
+foo.startSerial('/dev/cu.usbmodem1411');
+foo.debugServer(true);
+foo.debugSerial(true);
+
+on PC:
+
+ON MAC:
+
+var foo = require('./lukeserver.js');
+foo.startServer(8080);
+foo.startSerial('COM3');
+foo.debugServer(true);
+foo.debugSerial(true);
+
+this will connect to an Arduino and start streaming data on port 8080.
+
+To install NodeJS to get all of this running:
+
+ON MAC:
+
+download and install nodeJS (latest version)
+download and install arduino (latest version)
+open up a Terminal, and 'cd' into the folder where the node server file lives.
+install some packages:
+npm install mime
+npm install socket.io
+npm install serialport
+run your Node script to test things out.
+
+ON WINDOWS:
+download and install node version 0.12.7
+download and install python version 2.17.10
+run the node.js commmand prompt
+'cd' into the folder where the node server file lives
+install some packages:
+npm install mime
+npm install socket.io
+npm install serialport@1.7.4
+
+
+
+
+

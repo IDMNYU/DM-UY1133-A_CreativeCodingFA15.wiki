@@ -36,8 +36,8 @@ npm install serialport
 run your Node script to test things out.
 
 ON WINDOWS:
-download and install node version 0.12.7
-download and install python version 2.17.10
+download and install node version 0.12.7 -> https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi
+download and install python version 2.17.10 -> https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi
 run the node.js commmand prompt
 'cd' into the folder where the node server file lives
 install some packages:

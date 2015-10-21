@@ -1,6 +1,6 @@
 Hey gang.  So last week we checked out [NodeJS](https://nodejs.org/en/), an application framework that you drive with (server-side) Javascript.  This lets you do things like create custom web servers, connect to serial devices, and provide other interesting hooks between browser-based interfaces (e.g. p5.js) and the computer.  
 
-### SETUP
+#### SETUP
 
 Here's how to get setup with NodeJS so that it will (a) serve webpages and (b) connect to a serial port for [Arduino](http://arduino.cc).
 

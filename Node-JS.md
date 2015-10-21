@@ -10,10 +10,10 @@ To install NodeJS and Arduino to get all of this running:
 * download and install arduino (latest version)
 * open up a Terminal, and 'cd' into the folder where the node server file lives.
 * install some packages:
-* * npm install mime
-* * npm install socket.io
-* * npm install serialport
-* * run your Node script to test things out.
+** npm install mime
+** npm install socket.io
+** npm install serialport
+** run your Node script to test things out.
 
 ON WINDOWS:
 download and install node version 0.12.7 -> https://nodejs.org/dist/v0.12.7/node-v0.12.7-x86.msi

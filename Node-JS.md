@@ -15,7 +15,7 @@ To install NodeJS and Arduino to get all of this running:
     * npm install serialport
 * run your Node script to test things out.
 
-ON WINDOWS:
+**ON WINDOWS:**
 
 On Windows, we need to use a slightly older version of NodeJS to get the serial driver working.  Hopefully this will be fixed soon.  You will also need Python 2 to compile NodeJS packages... Python comes pre-installed on the Mac; you may have to install it on Windows.
 

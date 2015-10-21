@@ -30,8 +30,17 @@ On Windows, we need to use a slightly older version of NodeJS to get the serial 
     * npm install socket.io
     * npm install serialport@1.7.4
 
+#### GETTING IT ALL WORKING
 
-The stuff you need is in the Class 12 repository.  The main file you're gonna work with is called 'lukeserver.js'.  You link it into a Node js file that you write by using 'require' and binding it to a variable.  For example:
+The stuff you need is in the [Class 12](https://github.com/IDMNYU/DM-UY1133-A_CreativeCodingFA15/tree/master/Class12) repository.  The main file you're gonna work with is called [lukeserver.js](https://github.com/IDMNYU/DM-UY1133-A_CreativeCodingFA15/blob/master/Class12/lukeserver.js).  It will serve up websites from the folder where it's run, as well as folders below it in the file system hierarchy. It will also connect to a serial interface (e.g. an Arduino) and dump data from that interface over a web socket to any clients (i.e. web browsers) that are listening. 
+
+You don't run it directly.  Instead, you link it into a NodeJS server file that you write by using 'require' and binding it to a variable.  For example, to create a simple web server, you'd create a Javascript file in the same folder as the 'lukeserver.js' file and write:
+
+    var foo = require('./lukeserver.js');
+    foo.startServer(8080);
+    foo.debugServer(true);
+
+
 
 ON MAC:
 
@@ -52,4 +61,3 @@ foo.debugServer(true);
 foo.debugSerial(true);
 
 this will connect to an Arduino and start streaming data on port 8080.
-

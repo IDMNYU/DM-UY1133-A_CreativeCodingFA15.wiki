@@ -2,7 +2,7 @@ Hey gang!
 
 Here's a midterm assignment:
 
-Check out the MIDTERM folder in the git repository for the class.
+Check out the [MIDTERM](https://github.com/IDMNYU/DM-UY1133-A_CreativeCodingFA15/tree/master/MIDTERM) folder in the git repository for the class.
 
 There are three sketches I want you to make... one based on 01_CONWAY, another based on 02_SPIROGRAPH, and a third based on a combination of 03A_TURTLE and 03B_LINDENMAYER.  Instructions are in the comment blocks at the head of each project's 'sketch.js' file, so you can open them up and you'll see what you need to do.  The main thing is to understand the following concepts:
 
@@ -13,4 +13,3 @@ There are three sketches I want you to make... one based on 01_CONWAY, another b
 * in 03A_TURTLE and 03B_LINDENMAYER, we're using character symbols to drive an algorithmic drawing context.  Again, this is a use of a data type we're all familiar with (text strings) in an unfamiliar way that lets you do some very interesting things.
 
 Send me your Github links by 11/4 and we'll check 'em out in class.
-

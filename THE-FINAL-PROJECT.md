@@ -4,12 +4,12 @@ For the final you are welcome to work in teams (up to 4), and the mission is to 
 
 This could be:
 
-• A Game
-• An Interactive Installation
-• A Visualization
-• A Simulation
-• A Crazy psychedelic graphics experiment.
-• A Musical Instrument.
-• A Visual Instrument.
+* A Game
+*  An Interactive Installation
+*  A Visualization
+*  A Simulation
+*  A Crazy psychedelic graphics experiment.
+*  A Musical Instrument.
+*  A Visual Instrument.
 
 or anything in between.

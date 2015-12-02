@@ -15,6 +15,8 @@ Helen Carey GA for CC : Fridays, 1-3pm, MAGNET 824; helencarey@nyu.edu
 
 [[THE GREAT MIDTERM ASSIGNMENT]].  Due 11/4.
 
+[[THE FINAL PROJECT]].  Due 12/14.
+
 Software resources:
 
 [P5.js](http://p5js.org)

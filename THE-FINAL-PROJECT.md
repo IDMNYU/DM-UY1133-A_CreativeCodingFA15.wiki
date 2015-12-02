@@ -13,3 +13,14 @@ This could be:
 *  A Visual Instrument.
 
 or anything in between.
+
+Ideally, it should involve a web site that hosts a functioning version of the project, with documentation.  If the project requires physical input besides a mouse/keyboard (e.g. an Arduino), that should be documented as well.
+
+Be ambitious, and think up something you haven't seen before.  Send me a mission brief the week of 11/30 with your ideas, who is on your team, and what your thinking of doing, and we'll discuss in class on 12/2.
+
+Some great resources for ideas and inspiration:
+
+* [The Creators Project](http://thecreatorsproject.vice.com)
+* [OpenProcessing](http://www.openprocessing.org)
+* [The Eyeo Festival](http://eyeofestival.com)
+* [Google DevArt](https://devart.withgoogle.com)
